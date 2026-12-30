@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://srn1511.github.io/calcmint-tools/sitemap.xml
